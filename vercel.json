@@ -3,13 +3,18 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/happy-christening-and-1st-birthday",
+      "destination": "/cristel-happy-christening-and-1st-birthday",
+      "permanent": false
+    },
+    {
+      "source": "/happy-christening-and-1st-birthday",
+      "destination": "/cristel-happy-christening-and-1st-birthday",
       "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/happy-christening-and-1st-birthday",
+      "source": "/cristel-happy-christening-and-1st-birthday",
       "destination": "/index.html"
     }
   ]
