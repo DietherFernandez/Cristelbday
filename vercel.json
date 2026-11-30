@@ -3,18 +3,23 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "/cristel-happy-christening-and-1st-birthday",
+      "destination": "/cristel-joy-christening-and-1st-birthday",
       "permanent": false
     },
     {
       "source": "/happy-christening-and-1st-birthday",
-      "destination": "/cristel-happy-christening-and-1st-birthday",
+      "destination": "/cristel-joy-christening-and-1st-birthday",
+      "permanent": false
+    },
+    {
+      "source": "/cristel-happy-christening-and-1st-birthday",
+      "destination": "/cristel-joy-christening-and-1st-birthday",
       "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/cristel-happy-christening-and-1st-birthday",
+      "source": "/cristel-joy-christening-and-1st-birthday",
       "destination": "/index.html"
     }
   ]
